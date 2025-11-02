@@ -1,0 +1,66 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #011F3F;
+}
+
+.box {
+  height:100vh;
+  margin: 0px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2.3rem;
+  margin: 30px 0px;
+}
+
+button {
+    background-color: #00A896;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-family: "Chakra Petch", sans-serif;
+}
+
+button:hover {
+    background-color: #007363;
+    transform: translateY(-2px);
+}
+
+textarea {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 1.5rem;
+}
+
+#game-timer {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.5rem;
+}
+
+#game-result {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+}
+
+#game-message{
+    padding-bottom: 30px;
+}
+
+.neutral {
+    color: #FEF2BF;
+}
+
+.urgent {
+    color: #FF3F3F;
+}

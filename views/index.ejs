@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Anagram</title>
+  <link rel="stylesheet" type="text/css" href="styles/main.css">
+  <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch" rel="stylesheet">
+<body>
+  <div class="box">
+    <h1 class="neutral">Let's play Anagram!</h1>
+
+    <div id="game-timer" style="display:none">
+      <p id="timer" class="neutral"></p>
+    </div>
+
+    <div id="game-start">
+      <button id="start-btn">Start</button>
+    </div>
+
+    <div id="game-content" style="display:none">
+      <textarea 
+        id="game-response" 
+        type="text"
+        name="gameResponse"
+        placeholder="Type in your response here"
+        rows="6"
+        cols="50">
+      </textarea>
+    </div>
+
+    <div id="game-result" style="display:none">
+      <div class="neutral" id="game-message"></div>
+      <button id="restart-btn">Restart</button>
+    </div>
+  </div>
+  
+  
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> 
+  <script src="js/game.js" charset="utf-8"></script>
+</body>
+
+</html>
